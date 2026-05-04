@@ -1,7 +1,7 @@
 package me.ayydxn.artemis.api.player;
 
 /**
- * The current life status of a player within a game.
+ * The current life status of an {@link ArtemisPlayer} within a game.
  *
  * @author Ayydxn
  */
